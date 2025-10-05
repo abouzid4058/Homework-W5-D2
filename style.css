@@ -1,0 +1,56 @@
+/* ===== JSON Table Styling ===== */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  background-color: #fff;
+}
+
+/* Caption (Table Title) */
+.data-table caption {
+  background-color: #7b241c;   /* deep red */
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 1.1em;
+  padding: 12px;
+  letter-spacing: 0.5px;
+  caption-side: top;
+}
+
+/* Header Cells */
+.data-table th {
+  background-color: #99ccff;   /* light blue */
+  border: 1px solid #663300;
+  padding: 10px;
+  font-weight: bold;
+  color: #000;
+}
+
+/* Body Cells */
+.data-table td {
+  border: 1px solid #663300;
+  padding: 10px;
+  color: #222;
+}
+
+/* Alternating Row Colors for Readability */
+.data-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+/* Hover Effect */
+.data-table tbody tr:hover {
+  background-color: #eaffea;   /* pale green on hover */
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Optional Container Styling */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
